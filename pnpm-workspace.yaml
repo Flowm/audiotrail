@@ -16,3 +16,7 @@ catalog:
 update:
   ignoreDeps:
     - typescript
+
+permissions:
+  vue-router:
+    skills: false
