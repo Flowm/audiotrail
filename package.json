@@ -16,34 +16,34 @@
     "deploy:preview": "pnpm build && wrangler versions upload --preview-alias preview-$(git rev-parse --short=8 HEAD)"
   },
   "dependencies": {
-    "@fontsource-variable/schibsted-grotesk": "^5.3.1",
-    "@fontsource/ibm-plex-mono": "^5.3.2",
-    "@lucide/vue": "^1.89.0",
+    "@fontsource-variable/schibsted-grotesk": "^6.0.1",
+    "@fontsource/ibm-plex-mono": "^6.0.1",
+    "@lucide/vue": "^1.96.0",
     "@vueuse/core": "^15.1.0",
     "echarts": "^6.1.0",
     "fflate": "^0.8.4",
-    "papaparse": "^5.7.1",
-    "pinia": "^4.1.0",
-    "vue": "^3.5.47",
-    "vue-echarts": "^8.3.2",
-    "vue-router": "^5.6.1"
+    "papaparse": "^5.7.2",
+    "pinia": "^4.1.1",
+    "vue": "^3.5.48",
+    "vue-echarts": "^8.4.0",
+    "vue-router": "^5.7.7"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
-    "@types/node": "^26.6.11",
-    "@types/papaparse": "^5.5.2",
+    "@types/node": "^26.6.12",
+    "@types/papaparse": "^5.5.3",
     "@vite-pwa/assets-generator": "^2.0.0",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vue/tsconfig": "^0.9.1",
     "oxfmt": "catalog:",
     "oxlint": "catalog:",
     "tailwindcss": "^4.3.5",
     "typescript": "catalog:",
-    "vite": "^8.4.2",
+    "vite": "^8.4.6",
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.1.2",
-    "vue-tsc": "^3.4.1",
-    "wrangler": "^4.172.1"
+    "vue-tsc": "^3.4.5",
+    "wrangler": "^4.177.0"
   },
-  "packageManager": "pnpm@12.28.0"
+  "packageManager": "pnpm@12.31.0"
 }
