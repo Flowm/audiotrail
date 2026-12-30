@@ -13,7 +13,7 @@
     "lint": "oxlint && oxfmt --check && vue-tsc",
     "lint:fix": "oxlint --fix && oxfmt --write",
     "deploy": "pnpm build && wrangler deploy",
-    "deploy:preview": "pnpm build && wrangler versions upload --preview-alias preview-$(git rev-parse --short=8 HEAD)"
+    "deploy:preview": "pnpm build && wrangler preview"
   },
   "dependencies": {
     "@fontsource-variable/schibsted-grotesk": "^6.0.1",
